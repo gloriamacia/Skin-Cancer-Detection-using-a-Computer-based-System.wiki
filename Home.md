@@ -13,5 +13,8 @@ The proposed skin cancer detector is not meant to substitute doctors but to help
 
 It would be the doctor’s job to review afterwords this last dataset to identify the small percentage of samples that are actually healthy tissue, saving him or her hours of tedious work weekly that can be spended in more important tasks such as seeing patients or doing research.
 
-Why melanoma? Melanoma is the most dangerous form of skin cancer and early diagnosis plays an essential role in the control and cure of the disease. 
+Why melanoma? Melanoma is the most dangerous form of skin cancer and early diagnosis plays an essential role in the control and cure of the disease. The American Cancer Society’s estimates for melanoma in the United States for 2016 are:
+* About 76,380 new melanomas will be diagnosed (about 46,870 in men and 29,510 in women).
+* About 10,130 people are expected to die of melanoma (about 6,750 men and 3,380 women).
+
 
