@@ -25,13 +25,13 @@ It would be the doctor’s job to review afterwords this last dataset to identif
 
 Download the project folder and paste in the 'Normal' folder, your normal skin tissue samples. Paste in the 'Cancer' folder, the malignant melanoma tissue samples. The code expects RGB images in .png format (modify it if necessary) and can handle any image name. The more samples you have, the more robust your predictions on new data will be. 
 
-Run the Matlab code (Main.m): it will do image pre-processing, obtain image features, condition the data and get everything ready for the data analytics part (machine learning). If you don't own the Machine Learning Toolbox from Matlab you can download a free trial from [here.](http://de.mathworks.com/solutions/machine-learning/). Alternatively, you can use free tools such as [Weka.](http://www.cs.waikato.ac.nz/ml/weka/). In both cases, adjust the model parameters to get the best results and evaluate performance using the confusion matrix or the Receiver Operation Curve (ROC). 
+Run the Matlab code ([Main.m](https://github.com/gloriamacia/Skin-Cancer-Detection-using-a-Computer-based-System/blob/master/html/Main.pdf)): it will do image pre-processing, obtain image features, condition the data and get everything ready for the data analytics part (machine learning). If you don't own the Machine Learning Toolbox from Matlab you can download a free trial from [here.](http://de.mathworks.com/solutions/machine-learning/). Alternatively, you can use free tools such as [Weka.](http://www.cs.waikato.ac.nz/ml/weka/). In both cases, adjust the model parameters to get the best results and evaluate performance using the confusion matrix or the Receiver Operation Curve (ROC). 
 
 Use the model created with your data (or the sample data I provide combined with yours) to make predictions on new data. 
 
 * To use the model directly to make predictions on your own data
 
-Download the project folder and run the Main.m spript (Machine Learning Matlab Toolbox is required, you can download a free trial from [here.](http://de.mathworks.com/solutions/machine-learning/)
+Download the project folder and run the [Main.m](https://github.com/gloriamacia/Skin-Cancer-Detection-using-a-Computer-based-System/blob/master/html/Main.pdf) spript (Machine Learning Matlab Toolbox is required, you can download a free trial from [here.](http://de.mathworks.com/solutions/machine-learning/)
 
 In the project folder, create a new folder with your test data. The code expects RGB images in .png format (modify it if necessary) and can handle any image name. Repeat all the steps I did (image pre-processing, obtain image features, condition the data...) and enter this raw data to the models to make predictions. 
 
