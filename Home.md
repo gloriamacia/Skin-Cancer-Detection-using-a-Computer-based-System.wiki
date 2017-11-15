@@ -92,6 +92,9 @@ These results were obtained using 70% of the samples for the training, 15% for t
 
 The proposed skin cancer detector would correctly identify all the cancerigenous tissue samples and, if there is the slightest shadow of doubt, assign the sample to the melanoma group. It would be the doctor’s job to review afterwords this last dataset to identify this 15% of samples that are actually healthy tissue, saving him or her hours of tedious work weekly that can be spended in more important tasks such as seeing patients or doing research.
 
+## NOVEMBER 2017 UPDATES
+In order to have a deeper understanding of the mathematical principles behind Neural Networks I took a course at ETH Zürich called '227-1040-00L Theory, Programming and Simulation of Neuronal Networks' ​by Professor Dr. Ruedi Stoop. As a course projected I implemented a neural network from scratch in Mathematica and analysed again the data. I have attached my complete work in a separate folder named 'Mathematica' together with the final report and presentation.  
+
 ## CONTACT / TROUBLESHOOT 
 
 Contact me at gloriamaciamunoz@gmail.com if you have any problems using the code. Collaborations, comments or suggestions about how to improve any aspect of the project are welcome. Visit my blog for [more](https://techieladyblog.wordpress.com/) projects like this one. 
